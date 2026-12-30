@@ -25,7 +25,7 @@ jobs:
       MQTT_PORT: "1883"
     steps:
       - name: "Harden Runner"
-        uses: "anthony-spruyt/repo-operator/.github/actions/harden-runner@2f28ebf38280b60883c64829f969c6f74ddec606" # main
+        uses: "anthony-spruyt/repo-operator/.github/actions/harden-runner@016daa8eb3453bd7f2779e66f1796be5fd048f08" # main
         with:
           allowed-endpoints: >-
             api.github.com:443
